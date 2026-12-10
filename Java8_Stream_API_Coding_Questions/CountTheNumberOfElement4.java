@@ -7,6 +7,5 @@ public class CountTheNumberOfElement4 {
         long count = list.stream()
             .count();
         System.out.println(count);
-    }
-    
+    }   
 }
